@@ -1,0 +1,14 @@
+.btn{
+    background-color: #ccccccf0;
+}
+
+.btn-danger{
+    border: 2px solid #ccccccf0;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #aaaaaaf0;
+    border: 2px solid #aaaaaaf0;
+    transform: scale(1.1);
+}

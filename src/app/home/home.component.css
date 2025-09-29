@@ -1,0 +1,39 @@
+.imagem{
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 10%;
+flex-direction: column;
+}
+
+.card{
+width: 50%;
+height: 50%;
+align-items: center;
+padding: 10px;
+position: fixed;
+background-color: #cccccc69;
+}
+
+.card-btn{
+    width: 100px;
+    border: 2px solid #cccccc;
+    border-radius: 5px;
+    background-color: #cccccc;
+    transition: 0.5s;
+}
+
+.card-btn:hover{
+    background-color: #aaaaaa;
+    border: 2px solid #aaaaaa;
+    transform: scale(1.08);
+    cursor: pointer;
+}
+
+h2{
+    color: black;
+}
+ 
+p{
+    color: rgb(0, 0, 0);
+}
